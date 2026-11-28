@@ -1,0 +1,21 @@
+GEM
+  remote: https://rubygems.org/
+  specs:
+    minitest (5.27.0)
+
+PLATFORMS
+  aarch64-linux-gnu
+  arm64-darwin
+  ruby
+  x86_64-darwin
+  x86_64-linux
+  x86_64-linux-gnu
+
+DEPENDENCIES
+  minitest (~> 5.25)
+
+RUBY VERSION
+   ruby 3.4.10p104
+
+BUNDLED WITH
+   2.6.9

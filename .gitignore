@@ -1,18 +1,10 @@
-# Gemfile.lock (optional - some keep it, some don't)
-Gemfile.lock
-
-# Mac OS
-.DS_Store
-
-# IDE files
-.vscode/
-.idea/
-
-# Ruby version managers
+.bundle/
+vendor/bundle/
 .ruby-version
 .ruby-gemset
-
-# Temporary files
+.DS_Store
+.vscode/
+.idea/
 *.swp
 *.swo
 *~
