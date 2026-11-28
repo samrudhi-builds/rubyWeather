@@ -1,3 +1,4 @@
-source 'https://rubygems.org'
+source "https://rubygems.org"
 
-gem 'nokogiri', '~> 1.16'
+ruby ">= 3.4", "< 4"
+gem "minitest", "~> 5.25", group: :test
